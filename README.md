@@ -24,3 +24,17 @@ A sanitized portfolio showcase documenting **The Protocol**, a local multi-agent
         │
         ▼
 [Ollama Local Runtime (Docker Network)]
+```
+
+## Security & Engineering Controls
+
+* **Local-First Inference:** Keeps model execution inside Docker/Ollama to reduce third-party data exposure.
+* **Fail-Closed Policy Boundaries:** Separates agent routing from policy checks so unverified actions can be blocked or logged.
+* **Verifiable Audit Trail:** Append-only JSONL records with SHA-256 chaining/hashing to support incident review and integrity checks.
+* **Sanitized Public Surface:** Excludes `.env`, model weights, local volumes, and live audit exports.
+
+## Roadmap & Next Milestones
+
+* **Voice & Memory:** Integrate local text-to-speech output and controlled memory ingestion pipelines.
+* **Hardening:** Add schema validation tests, rate/concurrency limits, and reproducible `compose.example.yaml` health checks.
+* **Observability:** Pair audit logs with lightweight red-team/prompt-injection regression checks.
