@@ -11,7 +11,7 @@ A sanitized portfolio showcase documenting **The Protocol**, a local multi-agent
 
 * **C.O.R.E.:** Core orchestration layer coordinating task routing and agent responses over local FastAPI/Ollama services.
 * **G.U.A.R.D.:** Policy enforcement and guardrail boundary responsible for validating actions and writing tamper-evident SHA-256 JSONL audit logs.
-* **MUTHER:** Higher-level coordination and planned integration surface (voice/TTS output, cross-platform memory ingestion, and UI overlays).
+* **M.U.T.H.E.R.:** Higher-level coordination and planned integration surface (voice/TTS output, cross-platform memory ingestion, and UI overlays).
 
 ```text
 [Client / Overlay]
@@ -25,6 +25,17 @@ A sanitized portfolio showcase documenting **The Protocol**, a local multi-agent
         ▼
 [Ollama Local Runtime (Docker Network)]
 ```
+### System Component Glossary
+
+| Service | Expansion | Engineering & Security Role | Status |
+| --- | --- | --- | --- |
+| **C.O.R.E.** | Central Orchestration & Routing Engine | Request routing, Ollama LLM calls, and multi-agent handoffs | Active |
+| **G.U.A.R.D.** | Governance, User Approval & Risk Defense | Deterministic policy checks, human-in-the-loop gates, and SHA-256 JSONL audit logs | Active |
+| **M.U.T.H.E.R.** | Memory, Unified Trace & Historical Entity Retrieval | Local read-only knowledge/RAG indexing (Obsidian/Graphify) with source citations | Planned |
+| **S.C.O.U.T.** | Secured Collection, OSINT & Untrusted Triage | External ingestion boundary; quarantines untrusted data prior to inspection | Planned |
+| **F.O.R.G.E.** | Fabrication, Operations & Remediation Generation Engine | Drafts code, configs, and runbooks behind explicit approval gates | Planned |
+| **A.L.P.H.A.** | Adversarial Logging, Policy Harness & Audit | Automated purple-team eval suite, prompt-injection tests, and drift tracking | Planned |
+
 
 ## Security & Engineering Controls
 
